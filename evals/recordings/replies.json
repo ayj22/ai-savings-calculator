@@ -1,0 +1,441 @@
+{
+ "03d9d736b7eebbc9153d": {
+  "headline": "The high-scenario estimate shows a gain, but results depend on stated assumptions.",
+  "next_steps": [
+   "Prioritize further investment in SequelAgent and InvoiceAgent, which report gains and payback.",
+   "Review NotesAgent\u2019s use case and costs before further investment, given its loss and lack of payback at the recent rate.",
+   "Confirm model prices and validate the saved-time-reuse assumption before using the estimates to guide investment decisions."
+  ],
+  "not_working": [
+   "NotesAgent reports a loss of $6,399, return of -86%, and answer rate of 81%; it does not pay back at the recent rate.",
+   "The low scenario reports a loss of $35,828. The assumption that moves net value most is the share of saved time reused: net from $58,533 when lowered to $145,216 when raised.",
+   "Model prices are examples and have not been confirmed."
+  ],
+  "working": [
+   "For 1 June 2026 to 27 November 2026, the high scenario reports a net gain of $101,874 and return on investment of 206%. Figures are estimates that rest on stated assumptions.",
+   "Across 11,415 questions, the answer rate was 93%; net hours saved after checking time were 2,327, valued at $151,234.",
+   "SequelAgent reports a gain of $56,153, return of 303%, answer rate of 94%, and payback in August 2026.",
+   "InvoiceAgent reports a gain of $38,611, return of 283%, answer rate of 97%, and payback in September 2026.",
+   "PolicyHelper reports a gain of $13,509, return of 139%, answer rate of 91%, and payback in September 2026.",
+   "The base scenario reports a gain of $27,575."
+  ]
+ },
+ "1ccd467f51188c95a24b": {
+  "items": [
+   {
+    "category": "lookup",
+    "id": 0
+   },
+   {
+    "category": "analysis",
+    "id": 1
+   },
+   {
+    "category": "drafting",
+    "id": 2
+   },
+   {
+    "category": "drafting",
+    "id": 3
+   },
+   {
+    "category": "drafting",
+    "id": 4
+   },
+   {
+    "category": "drafting",
+    "id": 5
+   },
+   {
+    "category": "drafting",
+    "id": 6
+   },
+   {
+    "category": "lookup",
+    "id": 7
+   },
+   {
+    "category": "drafting",
+    "id": 8
+   }
+  ]
+ },
+ "43eb19477efc03a38c4c": {
+  "items": [
+   {
+    "category": "other",
+    "id": 0
+   },
+   {
+    "category": "processing",
+    "id": 1
+   },
+   {
+    "category": "analysis",
+    "id": 2
+   },
+   {
+    "category": "other",
+    "id": 3
+   },
+   {
+    "category": "other",
+    "id": 4
+   },
+   {
+    "category": "other",
+    "id": 5
+   }
+  ]
+ },
+ "52adee9b549aae5343bf": {
+  "items": [
+   {
+    "category": "policy",
+    "id": 0
+   },
+   {
+    "category": "policy",
+    "id": 1
+   },
+   {
+    "category": "policy",
+    "id": 2
+   },
+   {
+    "category": "policy",
+    "id": 3
+   },
+   {
+    "category": "policy",
+    "id": 4
+   },
+   {
+    "category": "policy",
+    "id": 5
+   },
+   {
+    "category": "policy",
+    "id": 6
+   },
+   {
+    "category": "processing",
+    "id": 7
+   },
+   {
+    "category": "processing",
+    "id": 8
+   },
+   {
+    "category": "processing",
+    "id": 9
+   },
+   {
+    "category": "processing",
+    "id": 10
+   },
+   {
+    "category": "processing",
+    "id": 11
+   },
+   {
+    "category": "processing",
+    "id": 12
+   },
+   {
+    "category": "processing",
+    "id": 13
+   },
+   {
+    "category": "processing",
+    "id": 14
+   },
+   {
+    "category": "drafting",
+    "id": 15
+   },
+   {
+    "category": "drafting",
+    "id": 16
+   },
+   {
+    "category": "drafting",
+    "id": 17
+   },
+   {
+    "category": "drafting",
+    "id": 18
+   },
+   {
+    "category": "drafting",
+    "id": 19
+   },
+   {
+    "category": "drafting",
+    "id": 20
+   },
+   {
+    "category": "drafting",
+    "id": 21
+   },
+   {
+    "category": "drafting",
+    "id": 22
+   },
+   {
+    "category": "other",
+    "id": 23
+   },
+   {
+    "category": "other",
+    "id": 24
+   }
+  ]
+ },
+ "60c0b8e46a18aa327e7f": {
+  "items": [
+   {
+    "category": "comparison",
+    "id": 0
+   },
+   {
+    "category": "lookup",
+    "id": 1
+   },
+   {
+    "category": "lookup",
+    "id": 2
+   },
+   {
+    "category": "comparison",
+    "id": 3
+   },
+   {
+    "category": "comparison",
+    "id": 4
+   },
+   {
+    "category": "comparison",
+    "id": 5
+   },
+   {
+    "category": "comparison",
+    "id": 6
+   },
+   {
+    "category": "analysis",
+    "id": 7
+   },
+   {
+    "category": "analysis",
+    "id": 8
+   },
+   {
+    "category": "comparison",
+    "id": 9
+   },
+   {
+    "category": "policy",
+    "id": 10
+   },
+   {
+    "category": "policy",
+    "id": 11
+   },
+   {
+    "category": "policy",
+    "id": 12
+   },
+   {
+    "category": "policy",
+    "id": 13
+   },
+   {
+    "category": "policy",
+    "id": 14
+   },
+   {
+    "category": "policy",
+    "id": 15
+   },
+   {
+    "category": "policy",
+    "id": 16
+   },
+   {
+    "category": "policy",
+    "id": 17
+   },
+   {
+    "category": "drafting",
+    "id": 18
+   },
+   {
+    "category": "other",
+    "id": 19
+   },
+   {
+    "category": "processing",
+    "id": 20
+   },
+   {
+    "category": "processing",
+    "id": 21
+   },
+   {
+    "category": "processing",
+    "id": 22
+   },
+   {
+    "category": "processing",
+    "id": 23
+   },
+   {
+    "category": "processing",
+    "id": 24
+   }
+  ]
+ },
+ "ab5599f26cdcd6766160": {
+  "headline": "Base scenario shows a net gain, but results depend on assumptions and agent performance varies.",
+  "next_steps": [
+   "Prioritize SequelAgent and InvoiceAgent for continued use, and verify their costs and value in operation.",
+   "Investigate NotesAgent's weak results and decide whether to improve or stop it; reassess PolicyHelper before further investment.",
+   "Validate model prices and the saved-time-reuse assumption, then review the scenarios before committing to broader investment."
+  ],
+  "not_working": [
+   "The low scenario reports a loss of $35,828, while the high scenario reports a gain of $101,874. The share of saved time reused moves net value from $2,808 when lowered to $52,341 when raised.",
+   "NotesAgent loses $7,011, has an 81% answer rate, and does not pay back at the recent rate. PolicyHelper loses $52.16, has a 91% answer rate, and has not yet paid back.",
+   "Model prices are examples and have not been confirmed, so the estimated net value and returns need validation."
+  ],
+  "working": [
+   "The base scenario reports a net gain of $27,575, a 56% return on investment, and payback in October 2026. These figures are estimates that rest on stated assumptions.",
+   "SequelAgent reports a gain of $21,390, a 115% return, and payback in September 2026; InvoiceAgent reports a gain of $13,248, a 97% return, and payback in October 2026."
+  ]
+ },
+ "b53978e5c6743230f231": {
+  "headline": "Low scenario estimates a net loss of $35,828; base and high scenarios estimate gains",
+  "next_steps": [
+   "Confirm model prices and validate the build-cost assumption before committing further investment.",
+   "Rework or pause investment in InvoiceAgent, NotesAgent, PolicyHelper, and SequelAgent until a route to positive net value is demonstrated.",
+   "Validate the base and high scenario assumptions against operating results before using their estimated gains to guide investment."
+  ],
+  "not_working": [
+   "For 1 June 2026 to 27 November 2026, the low scenario estimates a net loss of $35,828 and a return on investment of -73%. It shows 11,415 questions, a 93% answer rate, 208 net hours saved after checking time, and $13,531 in time value against total costs of $49,359.",
+   "Total cost is model $35.26, running $8,324, and build $41,000. Cost per successful answer is $5.55; payback is not yet reached, with about 23 more months at the recent rate.",
+   "InvoiceAgent loses $8,395, with a -62% return and 97% answer rate; it is not yet paid back, with about 8 more months at the recent rate.",
+   "NotesAgent loses $7,534, with a -101% return and 81% answer rate; it does not pay back at the recent rate.",
+   "PolicyHelper loses $11,624, with a -119% return and 91% answer rate; it does not pay back at the recent rate.",
+   "SequelAgent loses $8,274, with a -45% return and 94% answer rate; it is not yet paid back, with about 5 more months at the recent rate.",
+   "Build cost is the assumption that moves net value most: net from -$25,578 when lowered to -$46,078 when raised. Model prices are examples and have not been confirmed.",
+   "All figures are estimates that rest on stated assumptions."
+  ],
+  "working": [
+   "The base scenario estimates a net gain of $27,575; the high scenario estimates a net gain of $101,874."
+  ]
+ },
+ "f418bf5ac4af729637a2": {
+  "items": [
+   {
+    "category": "lookup",
+    "id": 0
+   },
+   {
+    "category": "lookup",
+    "id": 1
+   },
+   {
+    "category": "lookup",
+    "id": 2
+   },
+   {
+    "category": "lookup",
+    "id": 3
+   },
+   {
+    "category": "lookup",
+    "id": 4
+   },
+   {
+    "category": "lookup",
+    "id": 5
+   },
+   {
+    "category": "lookup",
+    "id": 6
+   },
+   {
+    "category": "lookup",
+    "id": 7
+   },
+   {
+    "category": "comparison",
+    "id": 8
+   },
+   {
+    "category": "comparison",
+    "id": 9
+   },
+   {
+    "category": "comparison",
+    "id": 10
+   },
+   {
+    "category": "comparison",
+    "id": 11
+   },
+   {
+    "category": "comparison",
+    "id": 12
+   },
+   {
+    "category": "comparison",
+    "id": 13
+   },
+   {
+    "category": "comparison",
+    "id": 14
+   },
+   {
+    "category": "comparison",
+    "id": 15
+   },
+   {
+    "category": "analysis",
+    "id": 16
+   },
+   {
+    "category": "analysis",
+    "id": 17
+   },
+   {
+    "category": "analysis",
+    "id": 18
+   },
+   {
+    "category": "analysis",
+    "id": 19
+   },
+   {
+    "category": "analysis",
+    "id": 20
+   },
+   {
+    "category": "analysis",
+    "id": 21
+   },
+   {
+    "category": "analysis",
+    "id": 22
+   },
+   {
+    "category": "analysis",
+    "id": 23
+   },
+   {
+    "category": "policy",
+    "id": 24
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+# Every figure the tracker reports is an estimate that rests on these numbers. They are EXAMPLES: replace them with yours.
+
+hourly_cost: 65                 # loaded cost of one hour of the people who ask
+realization: 0.5                # share of saved time that really goes into other work (rarely all of it)
+review_minutes: 2               # time spent checking an answer; an unhelpful answer wastes this time
+follow_up_share: 0.25           # a follow-up belongs to the same task, so it saves only this share of a new task
+helpful_rate_if_unrated: 0.7    # used for an agent with fewer than 10 rated answers; otherwise its own rate is used
+
+minutes_by_hand:                # minutes the task would take without the agent
+  lookup: 10
+  comparison: 35
+  analysis: 90
+  policy: 12
+  processing: 18
+  drafting: 20
+  other: 0
+  unclassified: 0               # nothing is claimed for a question that has not been classified
+
+prices_are_examples: true       # set to false once the prices below are your provider's
+model_price_per_million_tokens: {input: 1.00, output: 5.00}
+
+agents:                         # one-off build cost and monthly running cost (hosting, licences, upkeep time)
+  Sales data assistant: {build_cost: 90000, monthly_run_cost: 5000}
+  Store policy helper: {build_cost: 30000, monthly_run_cost: 2000}
+  Invoice checker: {build_cost: 45000, monthly_run_cost: 3000}
+  Meeting notes writer: {build_cost: 15000, monthly_run_cost: 1500}
+default_agent: {build_cost: 10000, monthly_run_cost: 500}
+
+scenarios:                      # multipliers applied to minutes_by_hand and realization
+  low: {minutes: 0.6, realization: 0.6}
+  base: {minutes: 1.0, realization: 1.0}
+  high: {minutes: 1.25, realization: 1.4}
