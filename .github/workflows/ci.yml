@@ -39,5 +39,5 @@ jobs:
           cache: pip
       - run: pip install --upgrade "pip>=26.2" && pip install -r requirements-dev.txt
       - run: python -m pytest -q
-      - name: Re-score recorded model replies (fails below 85% or on an unsupported brief)
-        run: python -m roi.evaluate --replay --min-accuracy 85
+      - name: Re-score recorded model replies (fails below 85%)
+        run: python -m roi.evaluate

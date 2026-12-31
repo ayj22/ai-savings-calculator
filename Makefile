@@ -6,9 +6,9 @@ setup:            ## create the virtual environment and install everything
 test:
 	$(PY) -m pytest -q
 eval:             ## live evaluation (needs OPENAI_API_KEY, makes about 10 model calls)
-	$(PY) -m roi.evaluate
+	$(PY) -m roi.evaluate --live
 replay:           ## re-score the recorded replies: free and deterministic
-	$(PY) -m roi.evaluate --replay --min-accuracy 85
+	$(PY) -m roi.evaluate
 security:         ## known vulnerabilities in dependencies, and risky code patterns
 	$(PY) -m pip_audit
 	.venv/bin/bandit -q -r roi
