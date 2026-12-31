@@ -1,6 +1,6 @@
 # AI Savings Calculator
 
-[Open the live app](https://ayj22-ai-savings-calculator.streamlit.app) · [Read its story](https://ayj22.github.io/northgate-portfolio/roi.html)
+[Open the live app](https://ayj22-ai-savings-calculator.streamlit.app/?embed=true) · [Read its story](https://ayj22.github.io/northgate-portfolio/roi.html)
 
 **Do our AI tools save more than they cost?**
 
